@@ -6,9 +6,9 @@
 
 One line of excuse for answering a three-paragraph message
 with a single letter, written to `/output/entry.txt` by
-`main.py`. The three paragraphs were read twice and felt
-properly. Then the brain filed the whole thing under k,
-for safekeeping.
+`main.py`. The paragraphs arrived at 07:12, mid-operation,
+with sterile hands held high, so the k was tapped with an
+elbow. The operation stayed clean. The conversation did not.
 
 ## Run it
 

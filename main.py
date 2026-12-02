@@ -2,15 +2,18 @@
 
 Someone poured their heart into three paragraphs and got back
 a single letter. This program writes the excuse for that reply:
-one flat line, fixed in advance, so two runs in the sandbox
-produce the same bytes every time.
+the paragraphs arrived at 07:12, mid-operation, with sterile
+hands held high, so the k was tapped with an elbow. The
+operation stayed clean. The conversation did not.
 """
 
 import os
 
 ENTRY = (
-    "I read all three paragraphs twice, felt everything, then "
-    "my brain filed the whole thing under k for safekeeping."
+    "Your three paragraphs arrived at 07:12 while I was "
+    "scrubbed in, sterile hands held high, so I tapped k "
+    "with my elbow: the operation stayed clean, the "
+    "conversation did not."
 )
 OUTPUT_NAME = "entry.txt"
 
