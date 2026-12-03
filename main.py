@@ -2,18 +2,18 @@
 
 Someone poured their heart into three paragraphs and got back
 a single letter. This program writes the excuse for that reply:
-the paragraphs arrived at 07:12, mid-operation, with sterile
-hands held high, so the k was tapped with an elbow. The
-operation stayed clean. The conversation did not.
+the full answer was written, then recognised as the 2019
+breakup text with the names swapped. The rerun was deleted
+and k went out instead, but the deletion came too late: the
+2019 version had already been heard.
 """
 
 import os
 
 ENTRY = (
-    "Your three paragraphs arrived at 07:12 while I was "
-    "scrubbed in, sterile hands held high, so I tapped k "
-    "with my elbow: the operation stayed clean, the "
-    "conversation did not."
+    "I wrote a reply, recognised my 2019 breakup text with "
+    "the names swapped, deleted the rerun and sent k — "
+    "turns out you'd already heard the 2019 version."
 )
 OUTPUT_NAME = "entry.txt"
 
