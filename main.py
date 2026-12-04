@@ -2,18 +2,19 @@
 
 Someone poured their heart into three paragraphs and got back
 a single letter. This program writes the excuse for that reply:
-the full answer was written, then recognised as the 2019
-breakup text with the names swapped. The rerun was deleted
-and k went out instead, but the deletion came too late: the
-2019 version had already been heard.
+the three paragraphs were printed at work, and the full
+four-paragraph answer printed with them. HR read both by 9:04,
+the manager sent the apology at 9:15, and the only line that
+still carried the replier's own name was k.
 """
 
 import os
 
 ENTRY = (
-    "I wrote a reply, recognised my 2019 breakup text with "
-    "the names swapped, deleted the rerun and sent k — "
-    "turns out you'd already heard the 2019 version."
+    "I printed your three paragraphs at work and my "
+    "four-paragraph reply printed too; HR read both by 9:04, "
+    "my manager sent you the apology at 9:15, and k was all "
+    "that still had my name on it."
 )
 OUTPUT_NAME = "entry.txt"
 
